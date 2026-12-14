@@ -4,7 +4,6 @@ USE prem_players;
 
 CREATE TABLE players(
 
-    player_name VARCHAR(50),
     first_name VARCHAR(50),
     last_name VARCHAR(50),
     position VARCHAR(50),
@@ -12,4 +11,3 @@ CREATE TABLE players(
     nationality VARCHAR(50),
     age INT
 );
-
