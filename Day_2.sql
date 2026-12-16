@@ -15,4 +15,4 @@ SELECT * FROM players;
 
 -- we can aslo insert a row with missing values by stating it in the () and which cloumn
 -- i.e -> Insert into table_name (column_name, column_name1, column_name2, ...)
--- it will leave the blacks with null vaules though
+-- it will leave the blanks with null vaules though
